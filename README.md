@@ -3,7 +3,7 @@
 Personal academic website of Ahhyun Yuh, built with Jekyll and served by GitHub Pages
 (GitHub builds it automatically on every push to `main`).
 
-- `index.html`: about, news, selected publications
+- `index.html`: about, news
 - `publications.html`: full publication list
 - `blog.html`: blog index (lists everything in `_posts/`)
 - `_posts/`: blog posts, one Markdown file each, named `YYYY-MM-DD-short-title.md`
