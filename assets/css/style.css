@@ -196,6 +196,9 @@ footer {
 
 @media (max-width: 640px) {
   .profile { float: none; width: 60%; margin: 0 auto 1.25rem; }
+  article.clearfix { display: flex; flex-direction: column; }
+  article.clearfix .post-header { order: -1; }
+  article.clearfix > p { margin: 0 0 1rem; }
   .post-header h1 { font-size: 2rem; }
   .navbar .inner { flex-direction: column; align-items: flex-start; gap: 0.3rem; }
   ol.bibliography li { flex-direction: column; gap: 0.4rem; }
