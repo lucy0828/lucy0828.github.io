@@ -7,6 +7,7 @@ kramdown:
 permalink: /blog/:year/:month/:title/
 nav:
   - { title: about, url: / }
+  - { title: projects, url: /projects/ }
   - { title: publications, url: /publications/ }
   - { title: blog, url: /blog/ }
   - { title: cv, url: /assets/pdf/Ahhyun_Yuh_CV.pdf }

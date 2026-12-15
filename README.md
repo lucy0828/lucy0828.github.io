@@ -4,7 +4,8 @@ Personal academic website of Ahhyun Yuh, built with Jekyll and served by GitHub 
 (GitHub builds it automatically on every push to `main`).
 
 - `index.html`: about, news
-- `publications.html`: full publication list
+- `projects.html`: projects (Penn4C, iCareLoop, BlinkWise)
+- `publications.html`: selected publications
 - `blog.html`: blog index (lists everything in `_posts/`)
 - `_posts/`: blog posts, one Markdown file each, named `YYYY-MM-DD-short-title.md`
 - `_drafts/`: unpublished drafts (see `example-post.md` for the format)
