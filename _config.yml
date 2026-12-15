@@ -1,0 +1,17 @@
+title: Ahhyun Yuh
+description: Ahhyun Yuh, Ph.D. student in Computer and Information Science at the University of Pennsylvania.
+url: https://lucy0828.github.io
+markdown: kramdown
+kramdown:
+  input: GFM
+permalink: /blog/:year/:month/:title/
+nav:
+  - { title: about, url: / }
+  - { title: publications, url: /publications/ }
+  - { title: blog, url: /blog/ }
+  - { title: cv, url: /assets/pdf/Ahhyun_Yuh_CV.pdf }
+# Substack: set to your publication URL, e.g. https://yourname.substack.com
+# New Substack posts are pulled into the blog every 6 hours (.github/workflows/sync-substack.yml),
+# and every post page shows a Subscribe link.
+substack_url: "https://ahhyunyuh.substack.com"
+exclude: [README.md, scripts]
