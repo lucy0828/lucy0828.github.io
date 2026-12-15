@@ -251,3 +251,19 @@ ul.post-list .meta, .empty { margin: 0; color: var(--muted); font-size: 0.9rem; 
   flex-wrap: wrap;
   gap: 0.6rem;
 }
+
+/* ---------- Projects ---------- */
+.project { padding: 1.1rem 0 1.3rem; border-bottom: 1px dashed var(--rule); }
+.project:last-of-type { border-bottom: none; }
+.project h3 { margin: 0 0 0.4rem; font-size: 1.2rem; font-weight: 500; }
+.project p { margin: 0 0 0.6rem; }
+.project .links { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.7rem; }
+.project .links a {
+  font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.03em;
+  border: 1px solid var(--text); color: var(--text); border-radius: 3px; padding: 0.05rem 0.5rem;
+}
+.project .links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.project .related { font-size: 0.85rem; font-weight: 500; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.project ul { margin: 0.3rem 0 0; padding-left: 1.2rem; font-size: 0.95rem; }
+.project li { margin: 0.2rem 0; }
+.project .venue { color: var(--muted); font-style: italic; white-space: nowrap; }
