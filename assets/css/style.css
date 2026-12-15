@@ -271,5 +271,6 @@ ul.post-list .meta, .empty { margin: 0; color: var(--muted); font-size: 0.9rem; 
 .project li { margin: 0.2rem 0; }
 .project .venue { color: var(--muted); font-style: italic; white-space: nowrap; }
 
-.profile .emails { margin-top: 0.7rem; font-size: 0.85rem; line-height: 1.6; text-align: center; }
-.profile .emails span { color: var(--muted); }
+.profile .emails { margin-top: 0.7rem; font-size: 0.85rem; line-height: 1.7; text-align: left; }
+.profile .emails a { display: flex; align-items: center; gap: 0.45rem; }
+.profile .emails svg { width: 15px; height: 15px; flex: none; fill: var(--muted); }
