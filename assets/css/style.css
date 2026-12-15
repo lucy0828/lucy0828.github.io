@@ -147,6 +147,7 @@ ol.bibliography li {
 }
 ol.bibliography li:last-child { border-bottom: none; }
 .badge-col { flex: 0 0 7.5rem; }
+.abbr { white-space: nowrap; }
 .abbr {
   display: inline-block;
   width: 100%;
