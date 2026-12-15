@@ -75,7 +75,7 @@ main {
   float: right;
   width: 30%;
   max-width: 240px;
-  margin: 0 0 1rem 1.75rem;
+  margin: 0.85rem 0 1rem 1.75rem; /* top lines up with the name */
   text-align: center;
 }
 .profile img, .profile .avatar {
